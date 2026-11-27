@@ -1,4 +1,4 @@
-# Hi, I'm Vaishnavi
+# Hi, I'm Vaishnavi Karande
 
 Third-year Computer Engineering student at **PVG College of Engineering and Technology, Pune**. I'm passionate about learning, with a strong interest in cybersecurity and software development.
 
